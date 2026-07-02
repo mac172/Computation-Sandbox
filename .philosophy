@@ -1,0 +1,24 @@
+The engine composes behaviors; it never understands domains.
+
+> "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away."
+
+Whether or not every software project can reach that ideal, it's a useful direction. Each time you remove a special case from the execution engine, you've made the architecture a little cleaner.
+
+
+Sandbox Design Principles
+
+1. The engine knows only computation.
+2. Nodes own domain knowledge.
+3. Every node has one responsibility.
+4. Interfaces are more important than implementations.
+5. Composition creates capability.
+6. Replace components, not the engine.
+7. Add features by adding nodes, not engine logic.
+
+
+# Core Philosophy
+> Life becomes manageable when you stop trying to build greatness directly and instead build small, reliable pieces that can grow into something greater through composition.
+
+>> The sandbox should make users participants in ideas, not observers of implementations.
+
+

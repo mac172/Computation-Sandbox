@@ -1,0 +1,20 @@
+{
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+	"js/ts.tsserver.maxMemory": 1024,
+	 "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/target/**": true,
+    "**/dist/**": true,
+    "**/.svelte-kit/**": true,
+    "**/.git/**": true
+  },
+
+  "search.exclude": {
+    "**/node_modules/**": true,
+    "**/target/**": true,
+    "**/dist/**": true,
+    "**/.svelte-kit/**": true
+  }
+}
